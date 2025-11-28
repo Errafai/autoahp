@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoAHP - Analytic Hierarchy Process</title>
+    <meta name="description" content="Calculateur AHP local gratuit pour la prise de décision." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      /* Print Specific Styles */
+      @media print {
+        @page { margin: 1cm; size: auto; }
+        body { 
+          background: white !important; 
+          color: black !important; 
+          font-size: 11pt; 
+        }
+        /* Force background colors to print (essential for charts/progress bars) */
+        * { 
+          -webkit-print-color-adjust: exact !important; 
+          print-color-adjust: exact !important; 
+        }
+        /* Hide all elements marked as no-print */
+        .no-print { display: none !important; }
+        
+        /* Ensure containers don't have shadows in print */
+        .shadow-lg, .shadow-sm { box-shadow: none !important; border: 1px solid #ddd !important; }
+        
+        /* Prevent page breaks inside charts and tables */
+        .break-inside-avoid {
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
+        
+        /* Expand layout to full width */
+        .max-w-5xl, .max-w-6xl, .max-w-2xl {
+          max-width: 100% !important;
+          width: 100% !important;
+          margin: 0 !important;
+          padding: 0 !important;
+        }
+      }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-50 text-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

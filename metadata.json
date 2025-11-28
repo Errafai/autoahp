@@ -1,0 +1,5 @@
+{
+  "name": "AutoAHP",
+  "description": "A fully local Analytic Hierarchy Process (AHP) calculator to help make complex decisions by structuring criteria and alternatives.",
+  "requestFramePermissions": []
+}

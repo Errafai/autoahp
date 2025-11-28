@@ -1,0 +1,6 @@
+/* Minimal site stylesheet to avoid missing asset errors during build
+   Tailwind CDN is loaded in index.html, so this file only provides base resets
+*/
+:root { --bg: #f8fafc; }
+html, body { height: 100%; margin: 0; padding: 0; }
+body { background: var(--bg); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }

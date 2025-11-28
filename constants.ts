@@ -1,0 +1,20 @@
+
+export const SAATY_SCALE = [
+  { value: 9, label: '9 - Extrême importance' },
+  { value: 8, label: '8 - Très forte à extrême' },
+  { value: 7, label: '7 - Très forte importance' },
+  { value: 6, label: '6 - Forte à très forte' },
+  { value: 5, label: '5 - Forte importance' },
+  { value: 4, label: '4 - Modérée à forte' },
+  { value: 3, label: '3 - Importance modérée' },
+  { value: 2, label: '2 - Faible à modérée' },
+  { value: 1, label: '1 - Importance égale' },
+  { value: 1/2, label: '1/2 - Faible à modérée (Réciproque)' },
+  { value: 1/3, label: '1/3 - Importance modérée (Réciproque)' },
+  { value: 1/4, label: '1/4 - Modérée à forte (Réciproque)' },
+  { value: 1/5, label: '1/5 - Forte importance (Réciproque)' },
+  { value: 1/6, label: '1/6 - Forte à très forte (Réciproque)' },
+  { value: 1/7, label: '1/7 - Très forte importance (Réciproque)' },
+  { value: 1/8, label: '1/8 - Très forte à extrême (Réciproque)' },
+  { value: 1/9, label: '1/9 - Extrême importance (Réciproque)' },
+];
